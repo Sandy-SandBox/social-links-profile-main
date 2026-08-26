@@ -146,7 +146,6 @@ footer {
 
 .profile__link {
   width: 100%;
-  /* font-size: var(--fz-l); */
   font-weight: var(--fw-700);
   color: inherit;
   padding: var(--space-4) 0;
